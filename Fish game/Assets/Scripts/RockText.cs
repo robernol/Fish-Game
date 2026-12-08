@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class RockText : MonoBehaviour
 {
     public TextMeshProUGUI textBox;
-    public string[] lines;
+    public string[] lines, characters, expressions;
     public float textSpeed;
     int index;
 

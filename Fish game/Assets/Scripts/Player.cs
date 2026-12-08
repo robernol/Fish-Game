@@ -6,7 +6,7 @@ public class Player : MonoBehaviour
     public GameObject rock, rod, stairs, fadeScreen;
     public SpriteRenderer rockIndicator, rodIndicator, stairsIndicator;
     public bool endDay, canMove;
-    public float timer;
+    public float timer, speed;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -111,11 +111,13 @@ public class Player : MonoBehaviour
     {
         if (Input.GetKey(KeyCode.A))
         {
-            transform.position += Vector3.left * 5f * Time.deltaTime;
+            GetComponent<SpriteRenderer>().flipX = true;
+            transform.position += Vector3.left * speed * Time.deltaTime;
         }
         if (Input.GetKey(KeyCode.D))
         {
-            transform.position += Vector3.right * 5f * Time.deltaTime;
+            GetComponent<SpriteRenderer>().flipX = false;
+            transform.position += Vector3.right * speed * Time.deltaTime;
         }
     }
 
