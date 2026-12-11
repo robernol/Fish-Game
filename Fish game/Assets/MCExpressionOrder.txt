@@ -1,0 +1,17 @@
+0 - Neutral
+1 - Smile
+2 - Happy
+3 - Excited
+4 - Unhappy
+5 - Surprise
+6 - Focused
+7 - Freaked
+8 - Pissed
+9 - Frustrated
+10 - Angry
+11 - Suspicious
+12 - Super Suspicious
+13 - Confused
+14 - Shocked
+15 - Goofy
+16 - Blush

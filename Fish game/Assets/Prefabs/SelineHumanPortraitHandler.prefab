@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4619900992992029225
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6475223631562016613}
+  - component: {fileID: 6464803966351368969}
+  m_Layer: 0
+  m_Name: SelineHumanPortraitHandler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6475223631562016613
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4619900992992029225}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.51905, y: 0.9095, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6464803966351368969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4619900992992029225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eea08e225f1a8964b9b9f12fa099780d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PortraitHandler
+  portraits:
+  - {fileID: 21300000, guid: bf617b5ca7be3c54180647d344135b01, type: 3}
+  - {fileID: 21300000, guid: 37bde25ce5e96cd489e244658d36faef, type: 3}
+  - {fileID: 21300000, guid: f56aa5c7be3e7c74ca7fea41922d1de3, type: 3}
+  - {fileID: 21300000, guid: f551b1253b738b94d9f4e457ddf00c45, type: 3}
+  - {fileID: 21300000, guid: ddfb13c9f28b53140ad527875d4017f9, type: 3}
+  - {fileID: 21300000, guid: 738cd025dc5840b43860c7affb9cff3c, type: 3}
+  - {fileID: 21300000, guid: 2bb8758853f525945bc198904aafc1b8, type: 3}
