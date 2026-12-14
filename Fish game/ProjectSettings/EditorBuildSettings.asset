@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/EnterName.unity
+    guid: eb86392367c819f4fabe8955a3370850
+  - enabled: 1
     path: Assets/Scenes/Main.unity
     guid: 7cef7d7bd7d70c54e9660575550b62d6
   - enabled: 1
@@ -17,6 +20,36 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Rock.unity
     guid: 498a4eae92e1a404d885823ffdc76710
+  - enabled: 1
+    path: Assets/Scenes/Confirmation.unity
+    guid: 627d90151f197d444a0b29052279ceab
+  - enabled: 1
+    path: Assets/Scenes/IntroCutscene.unity
+    guid: de2b013b879befc4ebad4b9138bd65cc
+  - enabled: 1
+    path: Assets/Scenes/Day0Opening.unity
+    guid: 8074a8671d982464087e0137cfbfb472
+  - enabled: 1
+    path: Assets/Scenes/Day0.unity
+    guid: 2769382737aed9f4e8d23b5e3403e018
+  - enabled: 1
+    path: Assets/Scenes/Day0Fishing.unity
+    guid: c3116dc020d820844b34588e539a0a05
+  - enabled: 1
+    path: Assets/Scenes/Day0Part2.unity
+    guid: 22aa9ac7b22c6d44ab159f47fa573da5
+  - enabled: 1
+    path: Assets/Scenes/Day0Cutscene.unity
+    guid: 60cd5f3c7ebdd4a4d8465dae9dd694cb
+  - enabled: 1
+    path: Assets/Scenes/Day0End.unity
+    guid: 556010648e0dc35488749099277a7602
+  - enabled: 1
+    path: Assets/Scenes/Day1.unity
+    guid: 7059958edd7b57a408239209b93717ce
+  - enabled: 1
+    path: Assets/Scenes/Day1Fishing.unity
+    guid: c11b18284cff7f540a7ecd274d03f4b0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

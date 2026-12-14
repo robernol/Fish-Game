@@ -6,9 +6,15 @@ public class FadeOut : MonoBehaviour
     float timer;
     bool screenState;
 
+    public bool FadeUponStarting;
+
     void Start()
     {
         screenState = false;
+        if ( FadeUponStarting)
+        {
+            TriggerFade(false);
+        }
     }
 
 

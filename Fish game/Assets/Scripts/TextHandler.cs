@@ -19,6 +19,10 @@ public class TextHandler : MonoBehaviour
     {
         textBox.text = string.Empty;
         StartDialogue();
+        for (int i = 0; i < lines.Length; i++)
+        {
+            lines[i] = lines[i].Replace("{Player}", PlayerName.Name);
+        }
     }
 
     void Update()
@@ -65,7 +69,7 @@ public class TextHandler : MonoBehaviour
         }
         else
         {
-            gameObject.SetActive(false);
+            Destroy(gameObject);
         }
     }
 
@@ -77,7 +81,7 @@ public class TextHandler : MonoBehaviour
         {
             case 0:
                 t = mc.GetComponent<PortraitHandler>().GetSprite(expression);
-                charName.text = "Character";
+                charName.text = PlayerName.Name.ToString();
                 break;
             
             case 1:
@@ -95,7 +99,11 @@ public class TextHandler : MonoBehaviour
 
             case 4:
                 t = seline0.GetComponent<PortraitHandler>().GetSprite(expression);
-                charName.text = "Seline";
+                if (expression >= 7)
+                {
+                    charName.text = "???";
+                }
+                else { charName.text = "Seline"; }
                 break;
             case 5:
                 t = seline1.GetComponent<PortraitHandler>().GetSprite(expression);
